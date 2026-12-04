@@ -13,7 +13,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 const asyncHandler = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 app.get('/api/health', (req, res) => {
-  res.json({ ok: true, framework: 'express', flavor: 'listen', service: '留言板', message: '服务运行中版本1' });
+  res.json({ ok: true, framework: 'express', flavor: 'listen', service: '留言板', message: '服务运行中版本222222' });
 });
 
 app.get('/api/users/:id', asyncHandler(async (req, res) => {
