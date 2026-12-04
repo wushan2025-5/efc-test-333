@@ -13,7 +13,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 const asyncHandler = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 app.get('/api/health', (req, res) => {
-  res.json({ ok: true, framework: 'express', flavor: 'listen', service: '留言板', message: '服务运行中' });
+  res.json({ ok: true, framework: 'express', flavor: 'listen', service: '留言板', message: '服务运行中版本1' });
 });
 
 app.get('/api/users/:id', asyncHandler(async (req, res) => {
@@ -34,8 +34,8 @@ app.get('/api/error-demo', asyncHandler(async () => {
 // ---------------------------------------------------------------------------
 // RDS Supabase 读写路由（supabase-js SDK / Data API 通道）
 // ---------------------------------------------------------------------------
-const supabaseUrl = process.env.HHHV_SUPABASE_URL;
-const supabaseKey = process.env.HHHV_SUPABASE_ANON_KEY;
+const supabaseUrl = process.env.UWU8_SUPABASE_URL;
+const supabaseKey = process.env.UWU8_SUPABASE_ANON_KEY;
 const supabase = supabaseUrl && supabaseKey
   ? createClient(supabaseUrl, supabaseKey, { auth: { persistSession: false, autoRefreshToken: false } })
   : null;
